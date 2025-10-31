@@ -1,0 +1,39 @@
+.table-wrapper {
+  overflow-x: auto; /* Enables horizontal scroll if needed */
+}
+
+/* Back button styling */
+.back-button {
+  background-color: transparent;
+  border: none;
+  color: black;
+  cursor: pointer;
+  font-size: 36px;
+}
+
+/* Heading style */
+.appointment-heading {
+  text-align: center;
+  margin-top: 20px;
+  font-family: 'Dancing Script', cursive;
+  color: brown;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .appointment-heading {
+    font-size: 24px;
+  }
+
+  .back-button {
+    font-size: 28px;
+  }
+
+  .appointment-section {
+    padding: 20px 10px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+}
